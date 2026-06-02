@@ -14,7 +14,7 @@
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.5.0",
     "@fortawesome/free-solid-svg-icons": "^6.5.0",
-    "axios": "^1.7.0",
+    "axios": "^1.16.1",
     "sirv-cli": "^3.0.0"
   },
   "devDependencies": {
