@@ -34,7 +34,7 @@
   "devDependencies": {
     "@angular-devkit/build-angular": "^21.0.0",
     "@angular/cli": "^21.0.0",
-    "@angular/compiler-cli": "^21.0.0",
+    "@angular/compiler-cli": "^21.2.15",
     "@angular/language-service": "^21.0.0",
     "concurrently": "^9.0.0",
     "json-server-auth": "^2.0.2",
